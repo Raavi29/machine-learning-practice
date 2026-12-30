@@ -60,7 +60,7 @@ and B occur together), confidence (how often B follows A), and lift (confidence
 just B being common. `apriori_rules.py` computes all three from scratch.
 
 ## On assignment 7 (CNN) — honest note
-A Convolutional Neural Network is built for images. The brief's suggestion to
+A Convolutional Neural Network is built for images. The course's suggestion to
 "turn delivery locations into images" is unusual for tabular data, and a real
 CNN needs TensorFlow/Keras (heavy, and not installed here). So this course uses
 scikit-learn's **MLP** (a genuine feed-forward neural network) for the neural
