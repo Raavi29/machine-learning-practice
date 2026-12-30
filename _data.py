@@ -9,7 +9,7 @@ column names and realistic ranges, using a fixed seed, so every script runs and
 every test passes offline.
 
 To use the REAL data: download the CSV from the link in the course, drop it in
-machine-learning/data/, and call pandas.read_csv(...) instead of the generator.
+data/, and call pandas.read_csv(...) instead of the generator.
 The columns line up, so nothing else changes.
 """
 

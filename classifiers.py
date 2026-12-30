@@ -7,7 +7,7 @@ Assignment 3 (Food Delivery): classify Fast vs Delayed.
 Assignment 4 (Global Pollution): classify Severity (Low/Medium/High).
 Each trains all three models and reports accuracy + F1 so you can compare.
 
-Run:  python machine-learning/classifiers.py
+Run:  python classifiers.py
 """
 
 from __future__ import annotations

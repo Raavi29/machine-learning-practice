@@ -6,7 +6,7 @@ Predict Forest_Loss_Area_km2 with a Support Vector Machine regressor (SVR).
 Compares a linear kernel with an RBF kernel, then does a small grid search over
 C and gamma. Reports MAE, RMSE and R2.
 
-Run:  python machine-learning/svm_deforestation.py
+Run:  python svm_deforestation.py
 """
 
 from __future__ import annotations

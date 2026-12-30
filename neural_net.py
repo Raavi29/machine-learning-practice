@@ -10,12 +10,12 @@ to learn the idea).
 - MLPRegressor:  Pollution Energy_Recovered.
 
 On assignment 7 (CNN): a convolutional network needs image inputs and
-TensorFlow/Keras. The brief's idea of "turn locations into images" is unusual
+TensorFlow/Keras. The course's idea of "turn locations into images" is unusual
 for tabular data. The honest approach, explained in GUIDE.md, is to use this MLP
 as the neural network for tabular features; if you want a true CNN later, the
 guide shows the Keras architecture to add once TensorFlow is installed.
 
-Run:  python machine-learning/neural_net.py
+Run:  python neural_net.py
 """
 
 from __future__ import annotations

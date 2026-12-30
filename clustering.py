@@ -6,7 +6,7 @@ Groups food-delivery orders and pollution records into clusters, picks the
 number of clusters with the Elbow method, and compares K-Means with
 Agglomerative (hierarchical) clustering using the silhouette score.
 
-Run:  python machine-learning/clustering.py
+Run:  python clustering.py
 """
 
 from __future__ import annotations

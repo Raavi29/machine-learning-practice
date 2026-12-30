@@ -11,7 +11,7 @@ lift.
 This is a small, self-contained implementation (no mlxtend needed) so you can
 see exactly how support/confidence/lift are computed.
 
-Run:  python machine-learning/apriori_rules.py
+Run:  python apriori_rules.py
 """
 
 from __future__ import annotations

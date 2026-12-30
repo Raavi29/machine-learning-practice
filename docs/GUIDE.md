@@ -1,5 +1,8 @@
 # Machine Learning — study guide
 
+The longer study notes for this project. Commands run from the top folder of the repo.
+
+
 Nine assignments built around three datasets the course provides on Google
 Drive: **Food Delivery Time**, **Global Pollution Analysis**, and
 **Deforestation**. The assignments walk up the ladder of techniques: regression
@@ -15,14 +18,14 @@ the generator — the columns line up.
 
 ## Setup / run / test
 ```
-pip install -r machine-learning/requirements.txt
-python machine-learning/regression.py
-python machine-learning/classifiers.py
-python machine-learning/clustering.py
-python machine-learning/neural_net.py
-python machine-learning/svm_deforestation.py
-python machine-learning/apriori_rules.py
-pytest machine-learning/tests          # 10 tests, all pass
+pip install -r requirements.txt
+python regression.py
+python classifiers.py
+python clustering.py
+python neural_net.py
+python svm_deforestation.py
+python apriori_rules.py
+pytest tests          # 10 tests, all pass
 ```
 
 ## How the 9 assignments map to the files
@@ -77,8 +80,3 @@ model = keras.Sequential([
 ])
 model.compile(optimizer="adam", loss="binary_crossentropy", metrics=["accuracy"])
 ```
-
-## On submission
-Tutedude wants `.ipynb` / Colab links. These are `.py` scripts so they can be
-tested; paste each into notebook cells with markdown explanations in your own
-words. I did **not** submit anything or create Colab links in your name.

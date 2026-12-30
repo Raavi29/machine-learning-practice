@@ -9,7 +9,7 @@ Regression, and classify pollution Severity with Logistic Regression.
 
 Runs on synthetic data matching the course schema (see _data.py).
 
-Run:  python machine-learning/regression.py
+Run:  python regression.py
 """
 
 from __future__ import annotations
